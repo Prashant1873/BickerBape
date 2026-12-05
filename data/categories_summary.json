@@ -1,98 +1,98 @@
 {
   "ELSS Tax Saver": {
-    "fund_count": 12,
-    "avg_3y_cagr": 11.38,
-    "avg_5y_cagr": 12.24,
-    "avg_10y_cagr": 15.18,
-    "avg_rolling_3y": 15.92,
-    "avg_volatility": 14.22
-  },
-  "Dividend Yield": {
-    "fund_count": 3,
-    "avg_3y_cagr": 8.65,
-    "avg_5y_cagr": 13.18,
-    "avg_10y_cagr": 13.19,
-    "avg_rolling_3y": 15.18,
-    "avg_volatility": 14.24
-  },
-  "Flexi Cap": {
-    "fund_count": 7,
-    "avg_3y_cagr": 13.49,
-    "avg_5y_cagr": 13.45,
-    "avg_10y_cagr": 15.79,
-    "avg_rolling_3y": 16.85,
-    "avg_volatility": 14.57
+    "fund_count": 5,
+    "avg_3y_cagr": 12.48,
+    "avg_5y_cagr": 13.07,
+    "avg_10y_cagr": 16.33,
+    "avg_rolling_3y": 17.63,
+    "avg_volatility": 15.35
   },
   "Large Cap": {
-    "fund_count": 11,
-    "avg_3y_cagr": 11.44,
-    "avg_5y_cagr": 11.09,
-    "avg_10y_cagr": 13.35,
-    "avg_rolling_3y": 14.21,
-    "avg_volatility": 14.08
+    "fund_count": 19,
+    "avg_3y_cagr": 10.92,
+    "avg_5y_cagr": 10.98,
+    "avg_10y_cagr": 13.73,
+    "avg_rolling_3y": 14.49,
+    "avg_volatility": 13.72
   },
   "Mid Cap": {
     "fund_count": 14,
-    "avg_3y_cagr": 12.89,
-    "avg_5y_cagr": 14.25,
-    "avg_10y_cagr": 16.18,
-    "avg_rolling_3y": 18.61,
-    "avg_volatility": 16.33
+    "avg_3y_cagr": 13.22,
+    "avg_5y_cagr": 14.94,
+    "avg_10y_cagr": 16.0,
+    "avg_rolling_3y": 19.42,
+    "avg_volatility": 16.53
   },
   "Multi Cap": {
-    "fund_count": 5,
-    "avg_3y_cagr": 13.76,
-    "avg_5y_cagr": 17.01,
-    "avg_10y_cagr": 16.83,
-    "avg_rolling_3y": 17.74,
-    "avg_volatility": 15.04
+    "fund_count": 7,
+    "avg_3y_cagr": 13.17,
+    "avg_5y_cagr": 12.09,
+    "avg_10y_cagr": 17.21,
+    "avg_rolling_3y": 20.33,
+    "avg_volatility": 14.29
   },
   "Sectoral / Thematic": {
-    "fund_count": 35,
-    "avg_3y_cagr": 14.01,
-    "avg_5y_cagr": 15.96,
-    "avg_10y_cagr": 14.96,
-    "avg_rolling_3y": 18.21,
-    "avg_volatility": 15.72
+    "fund_count": 45,
+    "avg_3y_cagr": 14.36,
+    "avg_5y_cagr": 13.63,
+    "avg_10y_cagr": 15.31,
+    "avg_rolling_3y": 18.07,
+    "avg_volatility": 16.0
   },
   "Small Cap": {
     "fund_count": 8,
-    "avg_3y_cagr": 12.91,
-    "avg_5y_cagr": 15.37,
-    "avg_10y_cagr": 14.91,
-    "avg_rolling_3y": 21.72,
-    "avg_volatility": 17.78
+    "avg_3y_cagr": 13.35,
+    "avg_5y_cagr": 16.0,
+    "avg_10y_cagr": 18.25,
+    "avg_rolling_3y": 20.37,
+    "avg_volatility": 17.58
   },
   "Value / Contra": {
-    "fund_count": 4,
-    "avg_3y_cagr": 11.28,
-    "avg_5y_cagr": 13.08,
-    "avg_10y_cagr": 14.89,
+    "fund_count": 5,
+    "avg_3y_cagr": 10.54,
+    "avg_5y_cagr": 13.22,
+    "avg_10y_cagr": 15.81,
     "avg_rolling_3y": 18.05,
-    "avg_volatility": 15.1
+    "avg_volatility": 14.7
+  },
+  "Flexi Cap": {
+    "fund_count": 6,
+    "avg_3y_cagr": 15.01,
+    "avg_5y_cagr": 11.83,
+    "avg_10y_cagr": 14.8,
+    "avg_rolling_3y": 16.98,
+    "avg_volatility": 14.95
+  },
+  "Dividend Yield": {
+    "fund_count": 1,
+    "avg_3y_cagr": 12.15,
+    "avg_5y_cagr": 12.2,
+    "avg_10y_cagr": 14.76,
+    "avg_rolling_3y": 14.91,
+    "avg_volatility": 12.75
   },
   "Focused Fund": {
-    "fund_count": 2,
-    "avg_3y_cagr": 11.48,
-    "avg_5y_cagr": 13.13,
-    "avg_10y_cagr": 15.69,
-    "avg_rolling_3y": 16.74,
-    "avg_volatility": 16.08
+    "fund_count": 5,
+    "avg_3y_cagr": 13.26,
+    "avg_5y_cagr": 12.36,
+    "avg_10y_cagr": 17.04,
+    "avg_rolling_3y": 17.89,
+    "avg_volatility": 14.63
   },
   "Large & Mid Cap": {
-    "fund_count": 3,
-    "avg_3y_cagr": 14.99,
-    "avg_5y_cagr": 12.72,
-    "avg_10y_cagr": 13.5,
-    "avg_rolling_3y": 21.09,
-    "avg_volatility": 14.22
+    "fund_count": 9,
+    "avg_3y_cagr": 15.1,
+    "avg_5y_cagr": 15.15,
+    "avg_10y_cagr": 17.21,
+    "avg_rolling_3y": 19.1,
+    "avg_volatility": 15.41
   },
   "Index Funds": {
-    "fund_count": 14,
-    "avg_3y_cagr": 10.28,
-    "avg_5y_cagr": 14.0,
+    "fund_count": 16,
+    "avg_3y_cagr": 10.02,
+    "avg_5y_cagr": 12.78,
     "avg_10y_cagr": 13.5,
-    "avg_rolling_3y": 14.59,
-    "avg_volatility": 14.94
+    "avg_rolling_3y": 16.12,
+    "avg_volatility": 16.61
   }
 }
