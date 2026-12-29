@@ -1,98 +1,90 @@
 {
   "ELSS Tax Saver": {
-    "fund_count": 21,
-    "avg_3y_cagr": 9.63,
-    "avg_5y_cagr": 12.51,
-    "avg_10y_cagr": 15.44,
-    "avg_rolling_3y": 15.95,
-    "avg_volatility": 14.46
-  },
-  "Value / Contra": {
-    "fund_count": 9,
-    "avg_3y_cagr": 9.14,
-    "avg_5y_cagr": 14.1,
-    "avg_10y_cagr": 16.01,
-    "avg_rolling_3y": 17.37,
-    "avg_volatility": 14.96
-  },
-  "Flexi Cap": {
-    "fund_count": 28,
-    "avg_3y_cagr": 10.84,
-    "avg_5y_cagr": 12.06,
-    "avg_10y_cagr": 15.37,
-    "avg_rolling_3y": 15.94,
-    "avg_volatility": 14.38
+    "fund_count": 15,
+    "avg_3y_cagr": 10.24,
+    "avg_5y_cagr": 12.1,
+    "avg_10y_cagr": 14.9,
+    "avg_rolling_3y": 16.81,
+    "avg_volatility": 14.53
   },
   "Dividend Yield": {
-    "fund_count": 12,
-    "avg_3y_cagr": 9.27,
-    "avg_5y_cagr": 13.48,
-    "avg_10y_cagr": 14.97,
-    "avg_rolling_3y": 16.53,
-    "avg_volatility": 13.92
+    "fund_count": 9,
+    "avg_3y_cagr": 8.82,
+    "avg_5y_cagr": 13.05,
+    "avg_10y_cagr": 14.28,
+    "avg_rolling_3y": 16.64,
+    "avg_volatility": 14.09
+  },
+  "Flexi Cap": {
+    "fund_count": 30,
+    "avg_3y_cagr": 10.5,
+    "avg_5y_cagr": 11.73,
+    "avg_10y_cagr": 15.37,
+    "avg_rolling_3y": 15.76,
+    "avg_volatility": 14.21
+  },
+  "Value / Contra": {
+    "fund_count": 7,
+    "avg_3y_cagr": 10.3,
+    "avg_5y_cagr": 14.16,
+    "avg_10y_cagr": 16.71,
+    "avg_rolling_3y": 17.96,
+    "avg_volatility": 13.76
   },
   "Focused Fund": {
     "fund_count": 17,
-    "avg_3y_cagr": 11.19,
-    "avg_5y_cagr": 12.76,
-    "avg_10y_cagr": 15.37,
-    "avg_rolling_3y": 16.58,
-    "avg_volatility": 14.72
+    "avg_3y_cagr": 10.56,
+    "avg_5y_cagr": 12.27,
+    "avg_10y_cagr": 15.29,
+    "avg_rolling_3y": 15.94,
+    "avg_volatility": 14.65
   },
   "Large & Mid Cap": {
-    "fund_count": 16,
-    "avg_3y_cagr": 10.66,
-    "avg_5y_cagr": 13.02,
-    "avg_10y_cagr": 15.49,
+    "fund_count": 20,
+    "avg_3y_cagr": 11.52,
+    "avg_5y_cagr": 13.06,
+    "avg_10y_cagr": 15.34,
     "avg_rolling_3y": 17.68,
-    "avg_volatility": 14.85
+    "avg_volatility": 14.96
   },
   "Large Cap": {
-    "fund_count": 14,
-    "avg_3y_cagr": 9.54,
-    "avg_5y_cagr": 11.09,
-    "avg_10y_cagr": 14.08,
-    "avg_rolling_3y": 14.62,
-    "avg_volatility": 14.14
-  },
-  "Multi Cap": {
-    "fund_count": 11,
-    "avg_3y_cagr": 11.35,
-    "avg_5y_cagr": 14.56,
-    "avg_10y_cagr": 16.35,
-    "avg_rolling_3y": 17.41,
-    "avg_volatility": 15.04
-  },
-  "Sectoral / Thematic": {
-    "fund_count": 55,
-    "avg_3y_cagr": 14.28,
-    "avg_5y_cagr": 16.03,
-    "avg_10y_cagr": 16.71,
-    "avg_rolling_3y": 18.12,
-    "avg_volatility": 15.86
+    "fund_count": 7,
+    "avg_3y_cagr": 10.02,
+    "avg_5y_cagr": 10.81,
+    "avg_10y_cagr": 13.45,
+    "avg_rolling_3y": 14.4,
+    "avg_volatility": 13.69
   },
   "Mid Cap": {
     "fund_count": 7,
-    "avg_3y_cagr": 11.79,
-    "avg_5y_cagr": 15.5,
-    "avg_10y_cagr": 16.73,
-    "avg_rolling_3y": 20.73,
-    "avg_volatility": 16.54
+    "avg_3y_cagr": 13.19,
+    "avg_5y_cagr": 14.4,
+    "avg_10y_cagr": 16.72,
+    "avg_rolling_3y": 19.77,
+    "avg_volatility": 16.14
+  },
+  "Multi Cap": {
+    "fund_count": 5,
+    "avg_3y_cagr": 13.27,
+    "avg_5y_cagr": 13.5,
+    "avg_10y_cagr": 13.5,
+    "avg_rolling_3y": 17.2,
+    "avg_volatility": 14.53
+  },
+  "Sectoral / Thematic": {
+    "fund_count": 26,
+    "avg_3y_cagr": 9.9,
+    "avg_5y_cagr": 12.72,
+    "avg_10y_cagr": 15.02,
+    "avg_rolling_3y": 16.79,
+    "avg_volatility": 15.66
   },
   "Small Cap": {
-    "fund_count": 18,
-    "avg_3y_cagr": 11.42,
-    "avg_5y_cagr": 14.84,
-    "avg_10y_cagr": 17.26,
-    "avg_rolling_3y": 20.2,
-    "avg_volatility": 16.97
-  },
-  "Index Funds": {
-    "fund_count": 23,
-    "avg_3y_cagr": 9.57,
-    "avg_5y_cagr": 10.36,
-    "avg_10y_cagr": 13.5,
-    "avg_rolling_3y": 16.6,
-    "avg_volatility": 15.53
+    "fund_count": 8,
+    "avg_3y_cagr": 8.95,
+    "avg_5y_cagr": 14.67,
+    "avg_10y_cagr": 17.62,
+    "avg_rolling_3y": 20.75,
+    "avg_volatility": 16.73
   }
 }
